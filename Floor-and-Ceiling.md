@@ -57,7 +57,7 @@ Statewide, ΔG rose in 99 of 99 counties (median about +19.4).
 
 ![County slope chart, G 2022 to G 2026](https://raw.githubusercontent.com/mbenson8989/Iowa-Election-Analysis/main/IA_Slope_G2022_to_G2026.png)
 
-*Each line is one county, G 2022 to G 2026*. Ceiling counties in orange, floor counties in blue, labeled with ΔG.*
+_Each line is one county, G 2022 to G 2026*. Ceiling counties in orange, floor counties in blue, labeled with ΔG._
 
 ---
 **Related:** [Bottom-Up Reverse Math](Reverse-Math) · [Graphs](Graphs) · [Locked Iowa Formula](Locked-Iowa-Formula) · [Home](Home)
