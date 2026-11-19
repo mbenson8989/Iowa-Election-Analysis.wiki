@@ -14,6 +14,16 @@
 
 **Denominator.** Total ballots cast: the SOS 2022 turnout report and the "Ballots Cast" column on the 2026 SOS results site. In 2022, total ballots equal the governor-race total including undervotes and overvotes in 99 of 99 counties. The current Nebraska pages divide by total votes in the governor race instead. On Iowa's numbers that alternative raises county ΔG by 0.23 points on average; this wiki uses ballots throughout.
 
+## Iowa fitted equation
+
+Ordinary least squares across all 99 counties:
+
+```
+Iowa equation: ΔG = 15.45 + 1.23 × (registration-share drop)
+```
+
+_n = 99, R² = 0.288; ballots denominator, active+inactive registration, 2026 unofficial ENR v387276._ This line describes the county pattern; it does not prove anything. The locked formula above uses a fixed 1:1 subtraction (residual = ΔG − registration-share drop). The fitted line is shown for comparison.
+
 ## Blank template
 
 | Line | Item | 2022 | 2026* |
