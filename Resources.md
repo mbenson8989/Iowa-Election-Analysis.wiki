@@ -8,7 +8,7 @@ Every number comes from the Iowa Secretary of State: the 2022 State Canvass and 
 
 ## Ten Iowa counties: the largest Democratic vote increases, 2022 to 2026
 
-These ten counties had the largest percentage increases in Democratic governor votes from 2022 to 2026\*. The ranking is (2026 votes ÷ 2022 votes) − 1, one decimal place. Democratic governor votes rose in all 99 Iowa counties. These are the ten largest increases by that measure.
+These ten counties had the largest percentage increases in Democratic governor votes from 2022 to 2026\*. The ranking is (2026 votes ÷ 2022 votes) − 1, one decimal place. Democratic governor votes rose in all 99 Iowa counties. These are the ten largest increases by that measure. Each graphic shows 2022 Democratic governor votes as a black bar and 2026\* votes as a yellow bar, with the percent increase between them.
 
 | Rank | County | Dem governor votes 2022 | Dem governor votes 2026\* | Increase\* |
 |---|---|---:|---:|---:|
@@ -22,6 +22,10 @@ These ten counties had the largest percentage increases in Democratic governor v
 | 8 | Sac | 754 | 1,568\* | **+108.0%\*** |
 | 9 | Lyon | 534 | 1,087\* | **+103.6%\*** |
 | 10 | Carroll | 1,854 | 3,760\* | **+102.8%\*** |
+
+[![Ten Iowa counties, Democratic vote increases 2022 to 2026](https://raw.githubusercontent.com/mbenson8989/Iowa-Election-Analysis/main/resources/flip/IA_top10_collage.png)](https://raw.githubusercontent.com/mbenson8989/Iowa-Election-Analysis/main/resources/flip/IA_top10_collage.png)
+
+_All ten counties, ranked by the increase in Democratic governor votes, 2022 to 2026*._
 
 [![Osceola County, Iowa, +150.2%](https://raw.githubusercontent.com/mbenson8989/Iowa-Election-Analysis/main/resources/flip/IA_top10_01_Osceola.png)](https://raw.githubusercontent.com/mbenson8989/Iowa-Election-Analysis/main/resources/flip/IA_top10_01_Osceola.png)
 
