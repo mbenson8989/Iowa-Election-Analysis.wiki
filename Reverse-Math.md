@@ -65,7 +65,7 @@ Offset need: switched votes = s × N; added votes = s × N ÷ (1 − p + s), whe
 - **The swing was near-uniform.** 83 of 99 county residuals are within 3 points of the median (+16.40\*).
 - **2026 is unofficial.** These totals come from the SOS results site and will be re-run after the State Canvass.
 
-![Residual bars by population](https://raw.githubusercontent.com/mbenson8989/Iowa-Election-Analysis/main/IA_Residual_Bars_by_Population.png)
+![Residual bars by population](https://raw.githubusercontent.com/mbenson8989/Iowa-Election-Analysis/main/graphics/IA_Residual_Bars_by_Population.png)
 
 *Residual (ΔG minus registration-share loss) for all 99 counties, largest to smallest population.*
 

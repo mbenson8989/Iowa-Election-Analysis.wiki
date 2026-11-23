@@ -51,11 +51,11 @@ Largest to smallest population.
 
 Statewide, ΔG rose in 99 of 99 counties (median about +19.4).
 
-![Delta-G by population, ceiling and floor counties marked](https://raw.githubusercontent.com/mbenson8989/Iowa-Election-Analysis/main/IA_DeltaG_by_Population.png)
+![Delta-G by population, ceiling and floor counties marked](https://raw.githubusercontent.com/mbenson8989/Iowa-Election-Analysis/main/graphics/IA_DeltaG_by_Population.png)
 
 *All 99 counties, ΔG in population order. Orange: ceiling (5 largest ΔG). Blue: floor (4 lowest 2022 Democratic registration share). Dashed red line at ΔG = 15.*
 
-![County slope chart, G 2022 to G 2026](https://raw.githubusercontent.com/mbenson8989/Iowa-Election-Analysis/main/IA_Slope_G2022_to_G2026.png)
+![County slope chart, G 2022 to G 2026](https://raw.githubusercontent.com/mbenson8989/Iowa-Election-Analysis/main/graphics/IA_Slope_G2022_to_G2026.png)
 
 _Each line is one county, G 2022 to G 2026*. Ceiling counties in orange, floor counties in blue, labeled with ΔG._
 

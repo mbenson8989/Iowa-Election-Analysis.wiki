@@ -6,45 +6,45 @@ All charts use the ballots denominator and list counties largest to smallest pop
 
 ## 1. County slope chart
 
-![County slope chart, G 2022 to G 2026](https://raw.githubusercontent.com/mbenson8989/Iowa-Election-Analysis/main/IA_Slope_G2022_to_G2026.png)
+![County slope chart, G 2022 to G 2026](https://raw.githubusercontent.com/mbenson8989/Iowa-Election-Analysis/main/graphics/IA_Slope_G2022_to_G2026.png)
 
 _Each line is one county, G 2022 to G 2026*. G rose in all 99 counties. Orange: the five ceiling counties; blue: the four floor counties; each labeled with its ΔG*._
 
 ## 2. ΔG by population
 
-![Delta-G for all 99 counties in population order, floor and ceiling marked](https://raw.githubusercontent.com/mbenson8989/Iowa-Election-Analysis/main/IA_DeltaG_by_Population.png)
+![Delta-G for all 99 counties in population order, floor and ceiling marked](https://raw.githubusercontent.com/mbenson8989/Iowa-Election-Analysis/main/graphics/IA_DeltaG_by_Population.png)
 
 _All 99 counties in population order. Ceiling: Crawford is the highest ΔG*. Floor by ΔG: Lyon is the lowest*. Dashed red line at 15._
 
 ## 3. Stacked share bars with registration loss
 
-![Vote-share gain above the line, registration-share loss below, by population](https://raw.githubusercontent.com/mbenson8989/Iowa-Election-Analysis/main/IA_Stacked_Share_Reg_Loss_by_Population.png)
+![Vote-share gain above the line, registration-share loss below, by population](https://raw.githubusercontent.com/mbenson8989/Iowa-Election-Analysis/main/graphics/IA_Stacked_Share_Reg_Loss_by_Population.png)
 
 _Democratic vote-share gain (above the line: 2022 share plus 2022 to 2026 gain*) and registration-share loss (below the line), all 99 counties in population order._
 
-![Vote-share gain above the line, registration-share loss below, sorted by 2022 Democratic share](https://raw.githubusercontent.com/mbenson8989/Iowa-Election-Analysis/main/IA_Stacked_Share_Reg_Loss_by_2022_Dem_Share.png)
+![Vote-share gain above the line, registration-share loss below, sorted by 2022 Democratic share](https://raw.githubusercontent.com/mbenson8989/Iowa-Election-Analysis/main/graphics/IA_Stacked_Share_Reg_Loss_by_2022_Dem_Share.png)
 
 *The same bars sorted by 2022 Democratic share of ballots, highest to lowest.*
 
 ## 4. Paired bars, 2022 vs 2026
 
-![Democratic share of ballots 2022 vs 2026 by county](https://raw.githubusercontent.com/mbenson8989/Iowa-Election-Analysis/main/IA_Paired_Bars_Dem_Share_2022_2026.png)
+![Democratic share of ballots 2022 vs 2026 by county](https://raw.githubusercontent.com/mbenson8989/Iowa-Election-Analysis/main/graphics/IA_Paired_Bars_Dem_Share_2022_2026.png)
 
 _Democratic share of ballots, 2022 (blue) and 2026* (orange), all 99 counties in population order._
 
 ## 5. Residual charts
 
-![Residual bars by population](https://raw.githubusercontent.com/mbenson8989/Iowa-Election-Analysis/main/IA_Residual_Bars_by_Population.png)
+![Residual bars by population](https://raw.githubusercontent.com/mbenson8989/Iowa-Election-Analysis/main/graphics/IA_Residual_Bars_by_Population.png)
 
 *Residual (ΔG minus registration-share loss) for all 99 counties. Shaded band: median ±3 points.*
 
-![Residual strip chart, 2022 to 2026 vs the 2018 to 2022 control](https://raw.githubusercontent.com/mbenson8989/Iowa-Election-Analysis/main/IA_Residual_Strip_2022_2026_vs_2018_2022_Control.png)
+![Residual strip chart, 2022 to 2026 vs the 2018 to 2022 control](https://raw.githubusercontent.com/mbenson8989/Iowa-Election-Analysis/main/graphics/IA_Residual_Strip_2022_2026_vs_2018_2022_Control.png)
 
 _Top: 2022 to 2026* residual. Bottom: the same formula on 2018 to 2022 (official both years). The spread is about the same in both cycles; only the direction and size of the shift differ. Orange: counties where Democratic votes rose while total ballots fell._
 
 ## 6. ΔG scatter (population)
 
-![Delta-G versus population, all 99 counties](https://raw.githubusercontent.com/mbenson8989/Iowa-Election-Analysis/main/IA_DeltaG_vs_Population_Scatter.png)
+![Delta-G versus population, all 99 counties](https://raw.githubusercontent.com/mbenson8989/Iowa-Election-Analysis/main/graphics/IA_DeltaG_vs_Population_Scatter.png)
 
 _ΔG* against population (log scale) for all 99 counties. County size explains almost none of the spread._
 
