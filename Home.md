@@ -6,7 +6,7 @@
 
 Method developed by Morissa Benson (CD3 Vice Chair, Nebraska GOP). It began with her [Cedar County Audit](https://github.com/mbenson8989/Nebraska-Election-Analysis-/wiki/Cedar-Audit) on the [Nebraska Election Analysis wiki](https://github.com/mbenson8989/Nebraska-Election-Analysis-/wiki), the origin of the ΔG method and the reverse step used here. This wiki applies the same arithmetic, unchanged, to all 99 Iowa counties. Data: Iowa Secretary of State (SOS) 2022 State Canvass Summary and turnout report, the SOS election-results site for 2026, and SOS voter-registration counts published on the Iowa Data Hub; population from the Census Bureau. Compiled 19 Nov 2026.
 
-**[Resources: shareable graphics →](Resources)**
+**New here? Start with the [README](README).** &nbsp;|&nbsp; **[Resources](Resources): the Attorney General letter, 99 county auditor letters, voting equipment, and shareable graphics.**
 
 ## Contents
 
@@ -17,6 +17,7 @@ Start with the Cedar County audit in Nebraska. That is where the method began. T
 3. [Locked Iowa Formula](Locked-Iowa-Formula): the equation, with a blank fill-in template
 4. [Floor and Ceiling Counties](Floor-and-Ceiling): the counties at the top and bottom of ΔG
 5. [Graphs](Graphs): slope chart, ΔG by population, stacked bars, paired bars, residual charts, scatter
+6. [Iowa County PDF Information](Iowa-County-PDF-Information): all 99 counties — registration, Democratic governor votes and total ballots, 2022 vs 2026\*
 
 ## Statewide at a glance
 
